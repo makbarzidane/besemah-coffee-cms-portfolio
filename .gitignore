@@ -1,0 +1,49 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Dependency folders
+vendor/
+node_modules/
+
+# Framework/build/runtime artifacts
+writable/
+storage/
+cache/
+logs/
+.vercel/
+
+# Database and backups
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.backup
+backup*/
+backups*/
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Do not publish full commercial source here
+app/
+api/
+public/
+database/
+tests/
