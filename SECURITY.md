@@ -1,28 +1,28 @@
 # Security and Public Repository Notes
 
-Repository ini dibuat sebagai portfolio public, bukan distribusi source code lengkap.
+This repository is intended as a public portfolio preview, not a full source code distribution.
 
-## Jangan Masukkan File Ini ke Repo Public
+## Do Not Publish These Files
 
 - `.env`
 - `.env.local`
-- credential database
-- password admin production
-- token Vercel
-- token hosting
-- credential SMTP
-- SQL import berisi data sensitif
-- file backup database production
-- source code lengkap template komersial
+- database credentials
+- production admin passwords
+- Vercel tokens
+- hosting tokens
+- SMTP credentials
+- SQL imports containing sensitive data
+- production database backups
+- complete commercial template source code
 
-## Praktik Aman
+## Safe Practices
 
-- Simpan source code asli di repository private.
-- Gunakan repo public hanya untuk dokumentasi, screenshot, dan link demo.
-- Jangan menampilkan password admin demo di README public.
-- Jika credential pernah dibagikan lewat chat atau screenshot, rotate/ganti credential tersebut.
-- Jika ingin menjual template, berikan akses source hanya ke pembeli melalui private repository atau file ZIP terkontrol.
+- Keep the original source code in a private repository.
+- Use this public repository only for documentation, screenshots, and the live demo link.
+- Do not publish demo admin passwords in the public README.
+- If credentials were ever shared through chat or screenshots, rotate them.
+- If the template is sold, provide source access only to buyers through a private repository or controlled ZIP package.
 
-## Demo Admin
+## Admin Demo
 
-Akses admin CMS sebaiknya diberikan hanya berdasarkan permintaan. Jika demo admin dibuat public, gunakan akun khusus demo dengan data dummy dan reset berkala.
+Admin CMS access should be provided only by request. If a public admin demo is enabled, use a dedicated demo account with dummy data and reset it regularly.

@@ -1,76 +1,76 @@
 # Case Study - Besemah Coffee CMS
 
-## Latar Belakang
+## Background
 
-Banyak UMKM kopi lokal membutuhkan website yang terlihat profesional, tetapi tetap mudah dikelola tanpa harus mengubah kode. Besemah Coffee CMS dibuat untuk menjawab kebutuhan tersebut dengan menggabungkan website publik dan admin panel sederhana.
+Many local coffee SMEs need a professional-looking website that can be updated without editing source code. Besemah Coffee CMS was created to address that need by combining a public-facing website with a simple admin panel.
 
-Website ini menonjolkan produk kopi, cerita brand, testimoni, galeri, dan jalur pemesanan langsung melalui WhatsApp.
+The website highlights coffee products, brand storytelling, testimonials, gallery content, and a direct ordering flow through WhatsApp.
 
-## Tujuan Project
+## Project Goals
 
-- Membuat website UMKM kopi yang siap dipresentasikan secara online.
-- Menyediakan CMS admin agar pemilik usaha bisa mengelola konten.
-- Membuat katalog produk yang rapi dan mudah dibuka dari desktop maupun mobile.
-- Menyediakan SEO dasar agar website lebih siap diindeks mesin pencari.
-- Mengarahkan pemesanan ke WhatsApp agar alur bisnis tetap sederhana.
+- Build an online-ready website for a local coffee business.
+- Provide an admin CMS so business owners can manage content.
+- Create a clean product catalog that works well on desktop and mobile.
+- Add basic SEO foundations for search engine indexing.
+- Keep the business flow simple by directing orders to WhatsApp.
 
-## Solusi
+## Solution
 
-Project dibuat menggunakan CodeIgniter 4 dengan struktur MVC. Konten utama disimpan di database dan dapat dikelola melalui admin panel.
+The project was built with CodeIgniter 4 using an MVC structure. Main website content is stored in a database and can be managed from the admin panel.
 
-Pengunjung dapat melihat produk, membaca profil brand, melihat galeri/testimoni, lalu menghubungi pemilik usaha melalui tombol WhatsApp atau form kontak.
+Visitors can browse products, read brand information, view galleries and testimonials, then contact the business through WhatsApp or the contact form.
 
-## Fitur Yang Dibangun
+## Built Features
 
-- Public website responsive
+- Responsive public website
 - Admin CMS
-- Manajemen produk dan kategori
-- Manajemen galeri dan testimoni
-- Manajemen halaman informasi
-- Form kontak
-- SEO dasar
-- Sitemap dinamis
-- Audit log admin
-- Backup database
-- Health check
+- Product and category management
+- Gallery and testimonial management
+- Information page management
+- Contact form
+- Basic SEO
+- Dynamic sitemap
+- Admin audit log
+- Database backup
+- Health check endpoint
 
-## Tantangan Teknis
+## Technical Challenges
 
-### Deployment PHP di Vercel
+### PHP Deployment on Vercel
 
-CodeIgniter 4 adalah aplikasi PHP yang biasanya berjalan di hosting PHP/MySQL. Untuk kebutuhan demo, project dibuat bisa berjalan di Vercel menggunakan PHP runtime.
+CodeIgniter 4 is a PHP application that is typically deployed on PHP/MySQL hosting. For demo purposes, the project was adapted to run on Vercel using a PHP runtime.
 
-Karena Vercel bersifat serverless dan filesystem tidak permanen, project menyediakan fallback SQLite sementara agar demo tetap bisa dibuka tanpa database eksternal.
+Because Vercel is serverless and does not provide permanent local filesystem storage, the project includes a temporary SQLite fallback so the demo can run without an external database.
 
-### Database Production
+### Production Database
 
-Database permanen idealnya memakai MySQL/MariaDB di hosting yang bisa diakses aplikasi. Untuk demo saat ini, koneksi MySQL cPanel dari Vercel belum dipakai karena remote MySQL hosting tidak terbuka untuk koneksi Vercel.
+A permanent production database should use MySQL/MariaDB on a hosting provider that can be reached by the application. For the current demo, the cPanel MySQL database is not connected to Vercel because remote MySQL access from Vercel timed out.
 
-Solusi production yang disarankan:
+Recommended production approaches:
 
-- deploy langsung ke hosting cPanel/PHP-MySQL, atau
-- gunakan database eksternal yang mendukung koneksi dari Vercel.
+- deploy directly to PHP/MySQL hosting such as cPanel, or
+- use an external database provider that supports connections from Vercel.
 
-## Hasil
+## Result
 
-Website sudah berhasil berjalan live di Vercel:
+The website is live on Vercel:
 
 ```text
 https://besemah-coffee-ci4.vercel.app
 ```
 
-Halaman utama, katalog produk, kontak, login admin, dan sitemap sudah dapat diakses.
+The homepage, product catalog, contact page, admin login, and sitemap are accessible.
 
-## Nilai Portfolio
+## Portfolio Value
 
-Project ini menunjukkan kemampuan membangun:
+This project demonstrates the ability to build:
 
-- website bisnis kecil
-- CMS custom
-- backend PHP MVC
+- small-business websites
+- custom CMS systems
+- PHP MVC backends
 - database-driven content
-- SEO dasar
-- deployment demo
-- dokumentasi project
+- basic SEO implementation
+- demo deployment workflows
+- project documentation
 
-Project ini cocok ditampilkan sebagai portfolio web developer untuk kategori website UMKM, CMS custom, dan katalog produk.
+It is suitable as a web developer portfolio project for small-business websites, custom CMS development, and product catalog systems.

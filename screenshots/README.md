@@ -1,8 +1,8 @@
 # Screenshots
 
-Tambahkan screenshot portfolio di folder ini.
+Add portfolio screenshots to this folder.
 
-Rekomendasi nama file:
+Recommended file names:
 
 - `home.png`
 - `products.png`
@@ -13,4 +13,4 @@ Rekomendasi nama file:
 - `admin-dashboard.png`
 - `admin-products.png`
 
-Pastikan screenshot tidak menampilkan password, token, atau credential sensitif.
+Make sure screenshots do not display passwords, tokens, or sensitive credentials.

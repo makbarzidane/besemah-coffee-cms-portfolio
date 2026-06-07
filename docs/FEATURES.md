@@ -2,50 +2,50 @@
 
 ## Public Website
 
-| Fitur | Status | Keterangan |
+| Feature | Status | Notes |
 | --- | --- | --- |
-| Beranda | Selesai | Hero/banner, CTA WhatsApp, produk pilihan |
-| Tentang | Selesai | Cerita brand, proses kopi, nilai lokal |
-| Katalog produk | Selesai | Produk aktif dari database |
-| Detail produk | Selesai | Slug SEO dan tombol pesan WhatsApp |
-| Kategori produk | Selesai | Filter produk berdasarkan kategori |
-| Pencarian produk | Selesai | Cari nama/deskripsi/kategori |
-| Galeri | Selesai | Foto atau placeholder galeri |
-| Testimoni | Selesai | Ulasan pelanggan |
-| Kontak | Selesai | Alamat, email, WhatsApp, sosial media |
-| Form kontak | Selesai | Pesan pengunjung masuk ke admin |
-| Halaman informasi | Selesai | FAQ, privacy, terms, shipping, payment, returns |
-| Sitemap | Selesai | Dinamis dari produk dan halaman aktif |
-| Robots.txt | Selesai | Mengarah ke sitemap production |
-| SEO dasar | Selesai | Meta title, description, OpenGraph, JSON-LD |
+| Homepage | Complete | Hero section, WhatsApp CTA, featured products |
+| About page | Complete | Brand story, coffee process, local value |
+| Product catalog | Complete | Active products from the database |
+| Product detail | Complete | SEO-friendly slug and WhatsApp order button |
+| Product categories | Complete | Filter products by category |
+| Product search | Complete | Search product name, description, and category |
+| Gallery | Complete | Gallery images or placeholders |
+| Testimonials | Complete | Customer reviews |
+| Contact page | Complete | Address, email, WhatsApp, social links |
+| Contact form | Complete | Visitor messages are stored for admin review |
+| Information pages | Complete | FAQ, privacy, terms, shipping, payment, returns |
+| Sitemap | Complete | Generated dynamically from active products and pages |
+| Robots.txt | Complete | Points to the production sitemap |
+| Basic SEO | Complete | Meta title, description, OpenGraph, JSON-LD |
 
 ## Admin CMS
 
-| Fitur | Status | Keterangan |
+| Feature | Status | Notes |
 | --- | --- | --- |
-| Login admin | Selesai | Autentikasi admin |
-| Logout admin | Selesai | Keluar dari sesi |
-| Dashboard | Selesai | Ringkasan data |
-| Kelola hero | Selesai | Edit banner beranda |
-| Kelola tentang | Selesai | Edit konten profil |
-| Kelola kategori | Selesai | CRUD kategori produk |
-| Kelola produk | Selesai | CRUD produk kopi |
-| Kelola galeri | Selesai | CRUD galeri |
-| Kelola testimoni | Selesai | CRUD testimoni |
-| Kelola kontak | Selesai | Edit alamat, WhatsApp, sosial media |
-| Kelola pesan | Selesai | Baca dan hapus pesan kontak |
-| Kelola SEO | Selesai | Meta title dan description per halaman |
-| Kelola halaman | Selesai | FAQ dan halaman footer |
-| Kelola setting | Selesai | Nama web, tagline, logo, warna tema |
-| Kelola user | Selesai | Admin user |
-| Ganti password | Selesai | Update password admin |
-| Audit log | Selesai | Catatan aktivitas admin |
-| Backup database | Selesai | Export SQL |
-| Deployment check | Selesai | Halaman kesiapan deploy |
+| Admin login | Complete | Admin authentication |
+| Admin logout | Complete | Session logout |
+| Dashboard | Complete | Data overview |
+| Hero management | Complete | Edit homepage banner |
+| About management | Complete | Edit profile/about content |
+| Category management | Complete | Product category CRUD |
+| Product management | Complete | Coffee product CRUD |
+| Gallery management | Complete | Gallery CRUD |
+| Testimonial management | Complete | Testimonial CRUD |
+| Contact management | Complete | Address, WhatsApp, social links |
+| Message management | Complete | Read and delete contact messages |
+| SEO management | Complete | Meta title and description per page |
+| Page management | Complete | FAQ and footer information pages |
+| Site settings | Complete | Site name, tagline, logo, theme color |
+| User management | Complete | Admin users |
+| Change password | Complete | Update admin password |
+| Audit log | Complete | Admin activity tracking |
+| Database backup | Complete | SQL export |
+| Deployment check | Complete | Deployment readiness page |
 
 ## Production Notes
 
-- Demo Vercel berjalan dengan SQLite sementara.
-- Untuk data permanen, gunakan MySQL/MariaDB eksternal atau hosting PHP/MySQL.
-- Upload gambar admin lebih cocok untuk hosting yang memiliki storage permanen.
-- Source code lengkap disimpan private karena project ini disiapkan sebagai template komersial.
+- The Vercel demo runs with temporary SQLite fallback.
+- For persistent data, use external MySQL/MariaDB or PHP/MySQL hosting.
+- Admin image uploads are better suited for hosting with permanent storage.
+- The full source code is kept private because this project is intended as a commercial template.

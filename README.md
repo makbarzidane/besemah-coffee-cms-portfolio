@@ -1,118 +1,118 @@
 # Besemah Coffee CMS - Portfolio Case Study
 
-Besemah Coffee CMS adalah website katalog dan CMS admin untuk UMKM kopi lokal Pagar Alam. Project ini dibuat sebagai template website bisnis kecil yang menampilkan profil brand, katalog produk, galeri, testimoni, kontak, dan pemesanan melalui WhatsApp.
+Besemah Coffee CMS is a catalog website and admin CMS concept for a local coffee business from Pagar Alam, Indonesia. The project was designed as a small-business website template that presents brand information, product catalogs, galleries, testimonials, contact details, and WhatsApp-based ordering.
 
-> Catatan: repository ini adalah versi portfolio/public preview. Source code lengkap tidak disertakan karena project ini disiapkan sebagai produk/template komersial.
+> Note: this repository is a public portfolio preview. The complete source code is not included because the project is intended as a commercial product/template.
 
 ## Live Demo
 
-Website demo:
+Demo website:
 
 ```text
 https://besemah-coffee-ci4.vercel.app
 ```
 
-Admin CMS tersedia untuk demo terbatas berdasarkan permintaan.
+Admin CMS access is available for limited demo purposes by request.
 
-## Ringkasan Project
+## Project Summary
 
-- Jenis website: website UMKM kopi dengan CMS admin
-- Target pengguna: UMKM kopi, brand lokal, katalog produk, dan bisnis kecil
+- Website type: coffee business website with admin CMS
+- Target users: coffee SMEs, local brands, product catalogs, and small businesses
 - Framework: CodeIgniter 4
-- Bahasa backend: PHP
-- UI: Bootstrap 5, CSS custom, JavaScript custom
-- Database production: MySQL/MariaDB
-- Demo deployment: Vercel dengan fallback SQLite sementara
-- Fokus utama: katalog produk, konten mudah dikelola, SEO dasar, dan pemesanan WhatsApp
+- Backend language: PHP
+- UI: Bootstrap 5, custom CSS, custom JavaScript
+- Production database target: MySQL/MariaDB
+- Demo deployment: Vercel with temporary SQLite fallback
+- Main focus: product catalog, editable content, basic SEO, and WhatsApp ordering
 
-## Fitur Utama
+## Key Features
 
 ### Public Website
 
-- Beranda dengan hero/banner
-- Halaman tentang brand
-- Katalog produk kopi
-- Detail produk dengan slug SEO
-- Kategori dan pencarian produk
-- Tombol pesan WhatsApp otomatis
-- Galeri
-- Testimoni pelanggan
-- Halaman kontak
-- Form kontak
-- Halaman informasi: FAQ, privacy policy, terms, shipping, payment, returns
-- Sitemap dinamis
+- Homepage with hero/banner section
+- Brand/about page
+- Coffee product catalog
+- SEO-friendly product detail pages
+- Product categories and search
+- Automatic WhatsApp order button
+- Gallery
+- Customer testimonials
+- Contact page
+- Contact form
+- Information pages: FAQ, privacy policy, terms, shipping, payment, returns
+- Dynamic sitemap
 - Robots.txt
-- Meta title dan meta description
-- OpenGraph dan JSON-LD LocalBusiness
+- Meta title and meta description
+- OpenGraph and JSON-LD LocalBusiness markup
 
 ### Admin CMS
 
-- Login dan logout admin
-- Dashboard ringkas
-- Kelola hero/banner
-- Kelola konten tentang
-- Kelola kategori produk
-- Kelola produk
-- Kelola galeri
-- Kelola testimoni
-- Kelola informasi kontak
-- Kelola pesan kontak masuk
-- Kelola halaman footer/informasi
-- Kelola SEO per halaman
-- Kelola pengaturan website
-- Kelola user admin
-- Audit log aktivitas admin
-- Backup database SQL
-- Health check aplikasi
+- Admin login and logout
+- Dashboard overview
+- Hero/banner management
+- About content management
+- Product category management
+- Product management
+- Gallery management
+- Testimonial management
+- Contact information management
+- Incoming contact message management
+- Footer/information page management
+- SEO settings per page
+- Website settings
+- Admin user management
+- Admin activity audit log
+- SQL database backup
+- Application health check
 
-## Status Demo
+## Demo Status
 
-Demo Vercel saat ini berjalan dengan mode demo otomatis. Data admin di demo dapat bersifat sementara karena deployment Vercel menggunakan filesystem serverless.
+The current Vercel demo runs in automatic demo mode. Admin data on the demo may be temporary because Vercel uses a serverless filesystem.
 
-Untuk penggunaan production penuh, project lebih cocok dipasang di hosting PHP/MySQL, VPS, atau Vercel dengan database dan storage eksternal.
+For a full production setup, the project is better deployed on PHP/MySQL hosting, a VPS, or Vercel with external database and external storage services.
 
-## Screenshot
+## Screenshots
 
-Screenshot dapat ditambahkan di folder `screenshots/`.
+Screenshots can be added to the `screenshots/` folder.
 
-Rekomendasi screenshot:
+Recommended screenshots:
 
-- Beranda
-- Katalog produk
-- Detail produk
-- Galeri
-- Kontak
-- Login admin
-- Dashboard admin
-- Halaman kelola produk
+- Homepage
+- Product catalog
+- Product detail
+- Gallery
+- Contact page
+- Admin login
+- Admin dashboard
+- Product management page
 
-## Apa Yang Ditampilkan di Repo Ini
+## What This Repository Includes
 
-Repository public ini hanya berisi:
+This public repository only includes:
 
-- dokumentasi portfolio
-- ringkasan fitur
-- studi kasus project
-- panduan demo
-- catatan teknologi
+- portfolio documentation
+- feature summary
+- project case study
+- demo guide
+- technology notes
 
-Repository ini tidak berisi:
+This repository does not include:
 
-- source code lengkap
-- file `.env`
-- credential database
-- password admin production
-- SQL import lengkap
-- token Vercel/hosting
+- complete source code
+- `.env` files
+- database credentials
+- production admin passwords
+- complete SQL imports
+- Vercel/hosting tokens
 
-## Kenapa Source Code Tidak Dibuka?
+## Why the Source Code Is Not Public
 
-Project ini disiapkan sebagai produk/template yang bisa dijual kembali atau dikustomisasi untuk client. Karena itu source code lengkap disimpan secara private untuk menjaga nilai komersial dan mencegah penggunaan ulang tanpa izin.
+This project is intended as a commercial product/template that can be sold or customized for clients. The full source code is kept private to protect its commercial value and prevent unauthorized reuse.
 
-## Penggunaan Komersial
+## Commercial Use
 
-Source code lengkap, setup hosting, custom domain, dan penyesuaian fitur dapat diberikan berdasarkan permintaan kerja sama atau pembelian template.
+The full source code, hosting setup, custom domain configuration, and feature customization can be provided through a commercial agreement or template purchase.
 
 ## Portfolio Description
 
-Website UMKM kopi dengan CMS custom berbasis CodeIgniter 4, fitur manajemen produk, kategori, galeri, testimoni, SEO dasar, form kontak, tombol WhatsApp, dan deployment demo di Vercel.
+A custom CodeIgniter 4 coffee business website with admin CMS, product management, categories, gallery, testimonials, basic SEO, contact form, WhatsApp ordering, and Vercel demo deployment.
